@@ -26,7 +26,7 @@ def listar_superheroes_recursivo(lista, indice=0):
         print(f"- {personaje['name']} (Real: {personaje['real_name']})")
     listar_superheroes_recursivo(lista, indice + 1)
 
-print("Ejercicio 1")
+print("Ejercicio 1 - Punto 1")
 personaje_buscado = "Captain America" 
 
 resultado = buscar_heroe_recursivo(superheroes, personaje_buscado)
